@@ -113,7 +113,6 @@
         </div>
       </div>
       <div class="modal-footer">
-        <button class="modal-btn modal-btn-a" id="btn-copy" onclick="copyConfig()">📋 复制配置</button>
         <button class="modal-btn modal-btn-c" id="btn-generate" onclick="generateSkill()">⚡ 生成 Skills</button>
       </div>
     </div>
@@ -229,13 +228,6 @@
 
     function closeModal() {
       document.getElementById('modal').classList.remove('active');
-    }
-
-    function copyConfig() {
-      if (!currentAgent) return;
-      const config = JSON.stringify(currentAgent, null, 2);
-      navigator.clipboard.writeText(config);
-      showToast('配置已复制到剪贴板', 'success');
     }
 
     function generateSkill() {
